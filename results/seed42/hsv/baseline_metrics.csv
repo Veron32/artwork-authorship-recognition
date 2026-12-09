@@ -1,0 +1,2 @@
+﻿feature;split;seed;best_c;validation_macro_f1;test_accuracy;test_macro_f1
+hsv;baseline;42;0.1;0.349760466456606;0.32142857142857145;0.31150715798607453

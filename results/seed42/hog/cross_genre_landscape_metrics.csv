@@ -1,0 +1,2 @@
+﻿feature;split;seed;best_c;validation_macro_f1;test_accuracy;test_macro_f1
+hog;cross_genre_landscape;42;1.0;0.3914839175030315;0.24047619047619048;0.19353381277215828

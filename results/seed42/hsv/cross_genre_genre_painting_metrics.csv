@@ -1,0 +1,2 @@
+﻿feature;split;seed;best_c;validation_macro_f1;test_accuracy;test_macro_f1
+hsv;cross_genre_genre_painting;42;1.0;0.32394227774799994;0.3142857142857143;0.3052954476708006

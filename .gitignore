@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset
+/data/
+
+# Individual predictions
+/results/**/*_predictions.csv
+
+# Virtual environment
+.venv/
+venv/
+
+# Auxiliary scripts
+list_media.py

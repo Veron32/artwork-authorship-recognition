@@ -1,0 +1,2 @@
+﻿feature;split;seed;best_c;validation_macro_f1;test_accuracy;test_macro_f1
+lbp;cross_genre_portrait;42;1.0;0.56681209450976;0.3261904761904762;0.32343525596926825
