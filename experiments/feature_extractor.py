@@ -13,15 +13,6 @@ from PIL import Image
 from skimage.feature import hog, local_binary_pattern
 
 
-# Allow imports from the project root when running this file directly.
-# PROJECT_ROOT = Path(__file__).resolve().parent.parent
-# sys.path.append(str(PROJECT_ROOT))
-
-# from config import (
-#     RAW_IMAGES_DIR
-# )
-
-
 IMAGE_SIZE = (256, 256)
 
 HOG_ORIENTATIONS = 9
@@ -32,14 +23,9 @@ HOG_CELLS_PER_BLOCK = (2, 2)
 LBP_POINTS = 8
 LBP_RADIUS = 1
 LBP_BINS = 256
-#LBP_METHOD = "default"
-#N_BINS = 2 ** N_POINTS
 
 #HSV parameters
 HSV_BINS = 32
-# H_BINS = 32
-# S_BINS = 32
-# V_BINS = 32
 
 def load_image(image_path: Path) -> Image.Image:
     """Load an image, convert it to RGB, and resize it."""
@@ -62,7 +48,6 @@ def extract_hog(image: Image.Image) -> np.ndarray:
         orientations=HOG_ORIENTATIONS,
         pixels_per_cell=HOG_PIXELS_PER_CELL,
         cells_per_block=HOG_CELLS_PER_BLOCK,
-       # block_norm="L2-Hys",
         feature_vector=True
     )
 
@@ -150,13 +135,3 @@ def extract_features(
     features = np.concatenate(features)
 
     return features
-
-
-# test
-# path = RAW_IMAGES_DIR / "camille-pissarro" / "landscape" / "a-cottage-in-the-snow-1879.jpg"
-# vector = extract_features(path, "hog")
-# print(vector)
-# vector = extract_features(path, "lbp")
-# print(vector)
-# vector = extract_features(path, "hog_hsv_lbp")
-# print(vector)
